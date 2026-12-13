@@ -12,3 +12,11 @@ public class JavaBasics{
         System.out.println("Hello World");
     }
 }
+
+// "\n"
+public class JavaBasics{
+    public static void main (String args [] ){
+        System.out.println("Hello World \nHellooo");
+        System.out.println("Hello World");
+    }
+}
