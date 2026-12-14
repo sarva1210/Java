@@ -55,3 +55,13 @@ public class JavaBasics{
         short n = 240;
     }
 }
+
+// sum a & b
+public class JavaBasics{
+    public static void main (String args [] ){
+        int a = 40;
+        int b = 90;
+        int sum = a + b;
+        System.out.println(sum);
+    }
+}
