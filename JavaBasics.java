@@ -20,3 +20,10 @@ public class JavaBasics{
         System.out.println("Hello World");
     }
 }
+
+// print *
+public class JavaBasics{
+    public static void main (String args [] ){
+        System.out.println("**** \n*** \n** \n*");
+    }
+}
