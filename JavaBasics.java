@@ -85,3 +85,23 @@ public class JavaBasics{
         System.out.println(name);
     }
 }
+
+// nextInt()
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        Scanner sc = new Scanner (System.in);
+        int num = sc.nextInt();
+        System.out.println(num);
+    }
+}
+
+// nextFloat()
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        Scanner sc = new Scanner (System.in);
+        float price = sc.nextFloat();
+        System.out.println(price);
+    }
+}
