@@ -165,3 +165,22 @@ public class JavaBasics{
         System.out.println("mod = " +  (a%b));
     }
 }
+
+// arithmatic operator (unary)
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int a = 39;
+        int b = ++a;
+        int c = --a;
+        int d = 55;
+        int e = d++;
+        int f = d--;
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(c);
+        System.out.println(d);
+        System.out.println(e);
+        System.out.println(f);
+    }   
+}
