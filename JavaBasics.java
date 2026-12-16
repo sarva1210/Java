@@ -140,3 +140,14 @@ public class JavaBasics{
         System.out.println(area);
     }
 }
+
+//type casting
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args []){
+        Scanner sc = new Scanner (System.in);
+        float a = 23.57f;
+        int b = (int) a;
+        System.out.println(b);
+    }
+}
