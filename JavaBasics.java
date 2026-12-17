@@ -231,3 +231,22 @@ public class JavaBasics{
         System.out.println(d);
     }
 }
+
+/*********** CONDITIONAL STATEMENTS ************/
+
+// if-else statement
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int age = 23;
+        if (age > 13 && age < 18){
+            System.out.println("teenager");
+        }
+        if (age >= 18){
+            System.out.println("adult : can drive , vote");
+        }
+        else{
+            System.out.println("not an adult")
+        }
+    }
+}
