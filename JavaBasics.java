@@ -212,3 +212,22 @@ public class JavaBasics{
         System.out.println(!(6<9));
     }
 }
+
+// assignment operator
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int a = 10;
+        a+=10;
+        int b = 12;
+        b-=2;
+        int c = 14;
+        c*=2;
+        int d = 16;
+        d/=4;
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(c);
+        System.out.println(d);
+    }
+}
