@@ -250,3 +250,21 @@ public class JavaBasics{
         }
     }
 }
+
+// print largest of 2 no's
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int a = 1;
+        int b = 3;
+        if (a > b){
+            System.out.println("a is largest of 2 no's");
+        }
+        if (a = b){
+            System.out.println("a is equal to b");
+        }
+        else{
+            System.out.println("b is largest of 2 no's");
+        }
+    }
+}
