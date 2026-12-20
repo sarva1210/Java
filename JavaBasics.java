@@ -339,3 +339,13 @@ public class JavaBasics{
         }
     }
 }
+
+// ternary operator
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int num = 23;
+        String type = ((num % 2) == 0) ? "even" : "odd" ;
+        System.out.println(type);
+    }
+}
