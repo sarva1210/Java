@@ -349,3 +349,13 @@ public class JavaBasics{
         System.out.println(type);
     }
 }
+
+// pass or fail
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int marks = 63;
+        String reportcard =  marks >= 33 ? "pass" : "fail" ;
+        System.out.println(reportcard);
+    }
+}
