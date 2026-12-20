@@ -320,3 +320,22 @@ public class JavaBasics{
         System.out.println("your tax is : " + tax);     
     }
 }
+
+// print largest of 3 no's
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int a = 1;
+        int b = 3;
+        int c = 6
+        if ((a >= b) && (a >= c)){
+            System.out.println("a is largest of 3 no's");
+        }
+        else if (b >= c){
+            System.out.println("b is largest of 3 no's");
+        }
+        else{
+            System.out.println("c is largest of 3 no's");
+        }
+    }
+}
