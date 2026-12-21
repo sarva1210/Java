@@ -425,3 +425,15 @@ public class JavaBasics {
 }
 
 /*********** LOOPS ************/
+
+// while loop
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int counter = 0;
+        while (counter < 11){
+            System.out.println("hello");
+            counter++;
+        }
+    }
+}
