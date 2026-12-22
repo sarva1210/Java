@@ -437,3 +437,15 @@ public class JavaBasics{
         }
     }
 }
+
+// print no's 0 to 10
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int num = 0;
+        while (num <= 10){
+            System.out.print(num + " ");
+            counter++;
+        }
+    }
+}
