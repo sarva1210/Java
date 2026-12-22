@@ -466,3 +466,16 @@ public class JavaBasics{
         System.out.println("sum is : " + sum); //extra space
     }
 }
+
+// print reverse of num
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int num = 923688239
+        while (num > 0){
+            int Lastdigit = n % 10;
+            System.out.println(Lastdigit + " ");
+            n = n/10;
+        }
+    }
+}
