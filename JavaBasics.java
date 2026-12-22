@@ -479,3 +479,18 @@ public class JavaBasics{
         }
     }
 }
+
+// or
+import java.util.*;
+public class JavaBasics{
+    public static void main(String args []){
+        int num = 83446547;
+        int rev = 0;
+        while(num > 0){
+            int Lastdigit = n % 10;
+            rev = (rev * 10) + Lastdigit;
+            n = n/10;
+        }
+        System.out.println(rev);
+    }
+}
