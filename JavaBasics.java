@@ -504,3 +504,13 @@ public class JavaBasics{
         }
     }
 }
+
+// print pattern *
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        for (int i=0 ; i<=4 ; i++){
+            System.out.println("****");
+        }
+    }
+}
