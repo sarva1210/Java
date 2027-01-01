@@ -676,3 +676,17 @@ public class JavaBasics{
         }
     }
 }
+
+// print reverse pattern * nested loop
+import java.util.*;
+public class JavaBasics{
+    public static void main (String args [] ){
+        int n = 6;
+        for (int i=0 ; i<=6 ; i++){
+            for(int j=0 ; j<=n-i+1 ; j++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
