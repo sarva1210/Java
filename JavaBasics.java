@@ -635,3 +635,31 @@ public class JavaBasics{
         }
     }
 }
+
+//Write a program that reads a set of integers and then prints the sum of the even and odd integers 
+import java.util.*;
+public class JavaBasics {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        int n; 
+        int num;
+        int evenSum = 0;
+        int oddSum = 0;
+
+        System.out.println("Enter how many numbers:");
+        n = sc.nextInt();
+        System.out.println("Enter the numbers:");
+
+        for (int i = 1; i <= n; i++) {
+            num = sc.nextInt();
+            if (num % 2 == 0) {
+                evenSum = evenSum + num;
+            }
+            else {
+                oddSum = oddSum + num;
+            }
+        }
+        System.out.println("Sum of even numbers: " + evenSum);
+        System.out.println("Sum of odd numbers: " + oddSum);
+    }
+}
